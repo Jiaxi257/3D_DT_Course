@@ -2,8 +2,8 @@
 
 ### LIST OF EXERCISES
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** Jiaxi Shi
+**Date:** 16/12/2026
 
 The exercises count for 5% of the final grade (results 2% + reflection 3%). Completing the other track as well gives a bonus of +2%.
 
@@ -19,7 +19,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 ## Chosen track
 
 - [ ] **Track A – no programming:** the 5 initial exercises
-- [ ] **Track B – advanced (programming needed):** cross-domain digital twin and sensor data integration
+- [x] **Track B – advanced (programming needed):** cross-domain digital twin and sensor data integration
 - [ ] **Bonus:** I completed both tracks
 
 ---
