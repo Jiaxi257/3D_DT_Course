@@ -5,31 +5,31 @@
 
 ## Preparation: existing Digital Twins
 
-### Example 1: _name of the Digital Twin_
+### Example 1: Ecology Digital Twin • Twekkelerveld
 
-**Link for access:** _URL_
-
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | --- |
-| What questions can it answer? |--- |
-| What is positive? | --- |
-| What would you have done differently? | --- |
-| Who are the target audience and stakeholders? | --- |
-| How are outcomes measured? | _Your answer here._ |
-
-### Example 2: _name of the Digital Twin_
-
-**Link for access:** _URL_
+**Link for access:** [_URL_](https://a-neighbourhood-scale-urban-digital-twin-for-energy-ecolog.pages.dev/)
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of the Digital Twin? | To improve energy efficiency and reduce urban heat in Twekkelerveld through neighbourhood-scale interventions. |
+| What questions can it answer? | How do tree planting, green roofs, solar panels and building insulation affect urban heat, energy demand, CO₂ emissions and investment costs? |
+| What is positive? | It combines ecological and energy assessment in one platform. Users can compare different interventions and explore trade-offs under budget and space constraints. |
+| What would you have done differently? | Allow users to specify the location of interventions rather than only adjusting their quantities or coverage. |
+| Who are the target audience and stakeholders? | Municipal planners, climate adaptation advisors, energy specialists, housing associations and local residents. |
+| How are outcomes measured? | By comparing NDVI, urban heat island intensity, annual energy demand, solar energy potential, CO₂ emissions and investment costs across different scenarios. |
+
+### Example 2: Digital Twin for PET Calculation, Municipality of Enschede
+
+**Link for access:** [_URL_](https://www.3drotterdam.nl/)
+
+| Question | Answer |
+| --- | --- |
+| What is the goal of the Digital Twin? | To provide an open 3D representation of Rotterdam for spatial visualization, analysis and urban planning. |
+| What questions can it answer? | How can urban spatial data be integrated, managed, visualized and analysed in a 3D environment?|
+| What is positive? |	Open data access, integration of multiple spatial datasets and interactive visualization and measurement tools.|
+| What would you have done differently? | Add scenario modelling and quantitative assessment of the impacts of spatial interventions. |
+| Who are the target audience and stakeholders? | Schools and universities, government and Rotterdam-based organisations, gamers, businesses from the Netherlands and abroad, as well as local residents. |
+| How are outcomes measured? | Through spatial measurements and visual analysis, without explicit performance indicators. |
 
 ## 1. Decision Making
 
@@ -85,10 +85,6 @@ Explain which data you need, whether it is available, and whether it is open sou
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
-### 2.1 Data needs
-
-| Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
-| --- | --- | --- | --- | --- | --- |
 | 3D building geometry | Represent buildings and roofs, calculate shading and simulate airflow. | Yes | Open data | [3DBAG](https://3dbag.nl/) | Download 3D building models for the study area and its surroundings. |
 | Ground surface geometry and types | Identify roads, sidewalks, paved areas, grass, bare soil and water bodies. | Partly | Both | [BGT – PDOK](https://app.pdok.nl/kadaster/bgt/download-viewer/) | Download BGT polygons and refine surface classifications using satellite images or municipal data. |
 | Roof surface types | Assign thermal properties to existing roofs and allow users to modify roof surfaces. | Partly | Both | [PDOK aerial imagery](https://app.pdok.nl/viewer/) | Identify roof surface types through satellite images, municipal records, or field observations. |
@@ -125,9 +121,7 @@ These datasets serve as inputs to ENVI-met. When users modify spatial objects, t
 
 Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 
-<!-- Uncomment and update this line to show your image:
 ![Flowchart of the Digital Twin](figures/flowchart.png)
--->
 
 ### 3.4 Methods and tools
 
@@ -146,9 +140,7 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 
 Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
 
-<!-- Uncomment and update this line to show your image:
 ![UI mockup of the Digital Twin](figures/ui-mockup.png)
--->
 
 ### 4.2 User interaction and expected outcomes
 
