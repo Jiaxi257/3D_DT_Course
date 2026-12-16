@@ -1,8 +1,8 @@
 # 3D Modelling for City Digital Twins – Student Submission
 
-**Student name:** _your name_
-**Student number:** _your number_
-**Area of interest / case study:** _short title_
+**Student name:** Jiaxi Shi
+**Student number:** 7766599
+**Area of interest / case study:** Nijkerk Heat Resilient DT
 
 ## How to use this repository
 
