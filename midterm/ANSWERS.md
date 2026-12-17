@@ -35,7 +35,7 @@
 
 ### 1.1 Your study case
 
-**Study case:** _Your answer here._
+**Study case:** Nijkerk Heat Resilience DT
 
 **What is your Digital Twin goal?**
 
@@ -85,9 +85,9 @@ Explain which data you need, whether it is available, and whether it is open sou
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
-| 3D building geometry | Represent buildings and roofs, calculate shading and simulate airflow. | Yes | Open data | [3DBAG](https://3dbag.nl/) | Download 3D building models for the study area and its surroundings. |
+| 3D building geometry | Represent buildings with boundary and height in LoD1. | Yes | Open data | [3DBAG](https://3dbag.nl/) | Download 3D building models for the study area and its surroundings. |
 | Ground surface geometry and types | Identify roads, sidewalks, paved areas, grass, bare soil and water bodies. | Partly | Both | [BGT – PDOK](https://app.pdok.nl/kadaster/bgt/download-viewer/) | Download BGT polygons and refine surface classifications using satellite images or municipal data. |
-| Roof surface types | Assign thermal properties to existing roofs and allow users to modify roof surfaces. | Partly | Both | [PDOK aerial imagery](https://app.pdok.nl/viewer/) | Identify roof surface types through satellite images, municipal records, or field observations. |
+| Roof surface types | Assign thermal properties to existing roofs and allow users to modify roof surfaces. | Partly | Both | [PDOK aerial imagery](https://app.pdok.nl/viewer/), [Municipality of Nijkerk](https://www.nijkerk.eu/)| Identify roof surface types through satellite images, municipal records, or field observations. |
 | Tree locations，species, and crown radius | Represent existing trees and allow users to add, move or remove trees. | Partly | Both | [BGT](https://app.pdok.nl/kadaster/bgt/download-viewer/), [Municipality of Nijkerk](https://www.nijkerk.eu/) | Combine BGT vegetation objects (species, and crown radius) with municipal tree inventories (location). |
 | Thermal properties of surface materials | Define albedo, emissivity, thermal conductivity and heat capacity. | Yes | Literature / licensed model databases | [ENVI-met database](https://envi-met.info/doku.php?id=filereference:dbssystem) | Collect representative values from material databases and scientific literature. |
 | Biophysical properties of vegetation | Represent leaf area density, solar radiation interception and evapotranspiration. | Yes | Literature / licensed model databases | [ENVI-met database](https://envi-met.info/doku.php?id=filereference:dbssystem) | Assign representative vegetation parameters based on tree species. |
