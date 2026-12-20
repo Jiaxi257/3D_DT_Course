@@ -122,7 +122,7 @@ _Optional: link to an output file or online result._
 ![Exercise B1 result](figures/track-b/b1_result.png)
 
 _Optional: link to your code, an output file or an online result._
-![link to my code](https://github.com/oikawakaki/twinCourse/tree/main/EXERCISE/twin_twekkelerveld)
+[link to my code](https://github.com/oikawakaki/twinCourse/tree/main/EXERCISE/twin_twekkelerveld)
 
 **Reflection**
 
@@ -140,7 +140,7 @@ _Optional: link to your code, an output file or an online result._
 ![Exercise B2 result](figures/track-b/b2_result.png)
 
 _Optional: link to your code, an output file or an online result._
-![link to my code](https://github.com/oikawakaki/twinCourse/tree/main/EXERCISE/enschede-sensor-twin)
+[link to my code](https://github.com/oikawakaki/twinCourse/tree/main/EXERCISE/enschede-sensor-twin)
 
 **Reflection**
 
