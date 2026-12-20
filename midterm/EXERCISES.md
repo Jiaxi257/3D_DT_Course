@@ -142,9 +142,9 @@ _Optional: link to your code, an output file or an online result._
 
 **Reflection**
 
-- **What did you do?**
-  _Your answer here._
-- **What did you struggle with, and how did you solve it?**
-  _Your answer here._
-- **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+- **What did you do?**\
+  I developed a sensor-based digital twin for temperature monitoring in Enschede. I retrieved temperature observations and sensor metadata from the RIVM API, validated the data, and created a FastAPI backend. I also built a web interface to display the sensor location, recent observations, data freshness, and temperature threshold status. Automatic updates and data caching were implemented.
+- **What did you struggle with, and how did you solve it?**\
+  I initially struggled with understanding the differences between Conda and venv, as well as the interaction between the frontend, backend, and external API. I resolved these issues by examining the code step by step and tracing how sensor data were retrieved, processed, and displayed. I also corrected the Uvicorn startup command after examining the error message.
+- **How useful is it for your own digital twin? Will you use it in your final?**\
+  This exercise is particularly relevant to my digital twin for assessing heat resilience in Nijkerk. Sensor observations could provide meteorological inputs and support the validation of simulated air temperatures. I plan to reuse the API structure and interactive map to visualise and compare simulated LST and PET across different spatial intervention scenarios. The distinction between measured and simulated data will also be important for interpreting the results.
