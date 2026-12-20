@@ -126,11 +126,11 @@ _Optional: link to your code, an output file or an online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+   I built a neighbourhood-scale digital twin of Twekkelerveld using Python and QGIS. I integrated open spatial datasets from BAG, 3D BAG, CBS, AHN and OpenStreetMap to assess energy demand, rooftop PV potential, tree canopy coverage and accessibility. I combined these indicators into an opportunity score and visualised the results in 2D and 3D.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  I encountered difficulties with building ID matching, API availability and QGIS visualisation. I corrected a Python function that processed building IDs, used the predefined fallback value when PVGIS was unavailable, and adjusted layer styles and coordinate transformations in QGIS.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  This exercise is particularly useful for my digital twin focusing on heat resilience in Nijkerk. I will reuse the data acquisition workflow, building height extraction and tree canopy mapping in my final project. These provide a spatial baseline for assessing the thermal impacts of changes to trees, ground surfaces and roofing materials.
 
 ### Exercise B2: Sensor data integration
 
